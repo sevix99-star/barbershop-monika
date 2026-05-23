@@ -95,6 +95,13 @@ h1, h2, h3, .ink-bleed {
   border-right: 1px solid var(--ink-lt);
 }
 
+.grid-hero-new {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2rem;
+  align-items: start;
+}
+
 .grid-about {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -159,6 +166,7 @@ h1, h2, h3, .ink-bleed {
 
 @media (max-width: 639px) {
   .grid-hero,
+  .grid-hero-new,
   .grid-about,
   .grid-map,
   .grid-booking-datetime,
@@ -209,7 +217,7 @@ h1, h2, h3, .ink-bleed {
     justify-content: center !important;
     gap: 0.25rem 1rem;
     padding: 0.4rem 1rem !important;
-    font-size: 0.55rem !important;
+    font-size: 0.65rem !important;
   }
 
   .header-top-bar span:last-child {
@@ -223,7 +231,7 @@ h1, h2, h3, .ink-bleed {
   .header-meta-row {
     flex-direction: column !important;
     gap: 0.25rem !important;
-    font-size: 0.55rem !important;
+    font-size: 0.65rem !important;
   }
 
   .header-meta-row span:nth-child(2) {

@@ -30,10 +30,10 @@ export default function ServicesSection() {
           {services.map(({ id, label, price, duration, Icon, description }) => (
             <article
               key={id}
-              className="ad-box ad-box-interactive"
+              className="ad-box-frame ad-box-interactive"
               aria-label={`${label}, ${price} złotych, ${duration} minut`}
             >
-              <div className="ad-box-inner" style={{ textAlign: 'center' }}>
+              <div style={{ textAlign: 'center' }}>
                 {/* Icon */}
                 <div style={{ color: 'var(--ink-lt)', marginBottom: '0.75rem' }} aria-hidden="true">
                   <Icon size={44} color="var(--ink-lt)" />
@@ -69,9 +69,9 @@ export default function ServicesSection() {
                   paddingTop: '0.75rem',
                 }}>
                   <div>
-                    <p className="text-numeral" style={{ fontSize: '1.5rem', color: 'var(--red)', margin: 0, lineHeight: 1 }}>
+                    <span className="font-numeral text-3xl" style={{ color: 'var(--red)', lineHeight: 1 }}>
                       {price} zł
-                    </p>
+                    </span>
                     <p className="text-caption" style={{ letterSpacing: '0.2em', margin: '0.2rem 0 0' }}>
                       CENA
                     </p>

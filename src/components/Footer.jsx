@@ -74,7 +74,7 @@ export default function Footer() {
         textAlign: 'center',
         padding: '0.75rem 2rem',
         fontFamily: 'Cinzel, serif',
-        fontSize: '0.55rem',
+        fontSize: '0.65rem',
         letterSpacing: '0.2em',
         color: 'var(--ink-fade)',
       }}>

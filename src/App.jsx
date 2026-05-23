@@ -27,9 +27,13 @@ export default function App() {
       </a>
       <Header />
       <Hero />
+      <div className="rule-ornament px-8">✦</div>
       <ServicesSection />
+      <div className="rule-ornament px-8">✦</div>
       <AboutSection />
+      <div className="rule-ornament px-8">✦</div>
       <BookingSection />
+      <div className="rule-ornament px-8">✦</div>
       <MapSection />
       <Footer />
     </div>

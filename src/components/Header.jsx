@@ -69,7 +69,7 @@ export default function Header() {
                 display: 'flex',
                 justifyContent: 'space-between',
                 fontFamily: 'Cinzel, serif',
-                fontSize: '0.6rem',
+                fontSize: '0.65rem',
                 letterSpacing: '0.15em',
                 color: 'var(--ink-lt)',
               }}

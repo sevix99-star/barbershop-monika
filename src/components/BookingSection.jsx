@@ -104,14 +104,14 @@ export default function BookingSection() {
         </div>
 
         {/* Wizard container */}
-        <div style={{
-          border: '2px solid var(--ink)',
-          borderRadius: '2px',
-          background: 'var(--paper)',
-          maxWidth: '900px',
-          margin: '0 auto',
-          overflow: 'hidden',
-        }}>
+        <div
+          className="ad-box-frame"
+          style={{
+            maxWidth: '900px',
+            margin: '0 auto',
+            overflow: 'hidden',
+          }}
+        >
           {/* Wizard header */}
           <div
             className="wizard-header-bar"
@@ -130,7 +130,7 @@ export default function BookingSection() {
             ✦ KROK {step + 1} Z 3 — {STEPS[step].desc.toUpperCase()} ✦
           </div>
 
-          <div className="wizard-inner" style={{ padding: '2rem' }}>
+          <div className="wizard-inner" style={{ padding: '1.25rem' }}>
             <ProgressDots step={step} />
 
             {step === 0 && (
