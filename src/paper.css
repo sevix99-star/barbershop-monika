@@ -270,6 +270,35 @@ h1, h2, h3, .ink-bleed {
   }
 }
 
+/* ── Touch targets — enforce 44px minimum on mobile ── */
+@media (max-width: 639px) {
+  .nav-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .cal-day-btn {
+    min-height: 44px;
+  }
+
+  .time-slot-btn {
+    min-height: 44px !important;
+  }
+
+  .btn-ghost {
+    min-height: 44px;
+  }
+
+  .btn-cancel {
+    min-height: 44px;
+    font-size: 0.7rem;
+    padding: 0.5rem 0.85rem;
+  }
+}
+
 /* ── Ad box (border-radius ≤ 4px strictly) ── */
 .ad-box {
   border: 2px solid var(--ink);

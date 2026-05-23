@@ -28,12 +28,15 @@ export function useBookings() {
    * @param {{ service: string, date: string, time: string, name: string, phone: string, email: string, notes: string }} booking
    */
   const addBooking = useCallback((booking) => {
+    const current = getBookings()
+    const duplicate = current.some(b => b.date === booking.date && b.time === booking.time)
+    if (duplicate) return null
     const entry = {
       id: `bk_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
       ...booking,
       createdAt: new Date().toISOString(),
     }
-    const updated = [...getBookings(), entry]
+    const updated = [...current, entry]
     saveBookings(updated)
     setBookings(updated)
     return entry
