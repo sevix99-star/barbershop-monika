@@ -798,6 +798,80 @@ body::before {
   z-index: 9999;
 }
 
+/* ── Wanted poster — portret Moniki ── */
+.wanted-poster {
+  border: 4px solid var(--ink);
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+  background: var(--paper-dk);
+  box-shadow: 5px 5px 0 var(--ink), inset 0 0 40px rgba(0,0,0,0.06);
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.wanted-poster::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed var(--ink-lt);
+  pointer-events: none;
+}
+
+/* ── Gazetowy banner tytułowy ── */
+.newspaper-masthead {
+  text-align: center;
+  border-top: 4px double var(--ink);
+  border-bottom: 4px double var(--ink);
+  padding: 0.5rem 0;
+  margin-bottom: 1.5rem;
+}
+.newspaper-masthead-title {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 900;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-shadow: var(--ink-bleed);
+  margin: 0;
+  line-height: 1.1;
+}
+.newspaper-masthead-meta {
+  font-family: 'IM Fell English', serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-fade);
+  margin: 0.3rem 0 0;
+  text-transform: uppercase;
+}
+
+/* ── Wycinki gazety — lekka rotacja kart usług ── */
+.clipping-tilt-l { transform: rotate(-0.7deg); box-shadow:  4px 4px 0 var(--ink-lt); }
+.clipping-tilt-r { transform: rotate( 0.6deg); box-shadow: -3px 4px 0 var(--ink-lt); }
+@media (max-width: 639px) {
+  .clipping-tilt-l,
+  .clipping-tilt-r { transform: none; box-shadow: none; }
+}
+
+/* ── Czarny banner działu gazety ── */
+.section-band {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 900;
+  font-size: clamp(0.75rem, 1.8vw, 1rem);
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
 /* ── Print stylesheet (Admin Panel) ── */
 @media print {
   .btn-vintage,

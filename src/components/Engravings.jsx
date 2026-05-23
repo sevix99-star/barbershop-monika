@@ -76,11 +76,11 @@ export function WashEngraving({ size = 48, color = 'currentColor' }) {
 
 export function SERVICES() {
   return [
-    { id: 'strzyzenie', label: 'Strzyżenie klasyczne', price: 50, duration: 30, Icon: ScissorsEngraving, description: 'Precyzyjne strzyżenie maszyną i nożyczkami' },
-    { id: 'strzyzenie-broda', label: 'Strzyżenie + broda', price: 80, duration: 60, Icon: BeardEngraving, description: 'Kompleksowa stylizacja — włosy i zarost' },
-    { id: 'golenie', label: 'Golenie brzytwą', price: 60, duration: 45, Icon: RazorEngraving, description: 'Tradycyjne golenie na gorący ręcznik' },
-    { id: 'broda', label: 'Modelowanie brody', price: 40, duration: 30, Icon: CombEngraving, description: 'Przystrzyżenie i wyczesanie brody' },
-    { id: 'strzyzenie-mycie', label: 'Strzyżenie + mycie', price: 65, duration: 45, Icon: WashEngraving, description: 'Strzyżenie z mycem i masażem głowy' },
-    { id: 'wasy', label: 'Pielęgnacja wąsów', price: 30, duration: 20, Icon: MustacheEngraving, description: 'Modelowanie i przystrzyżenie wąsów' },
+    { id: 'strzyzenie', label: 'Strzyżenie klasyczne', price: 50, duration: 30, Icon: ScissorsEngraving, description: 'Klasyk. Bo po co naprawiać, co działa?' },
+    { id: 'strzyzenie-broda', label: 'Strzyżenie + broda', price: 80, duration: 60, Icon: BeardEngraving, description: 'Jedno krzesło. Dwa zabiegi. Pełna satysfakcja.' },
+    { id: 'golenie', label: 'Golenie brzytwą', price: 60, duration: 45, Icon: RazorEngraving, description: 'Brzytwa w rękach Moniki to sztuka — nie wypadek.' },
+    { id: 'broda', label: 'Modelowanie brody', price: 40, duration: 30, Icon: CombEngraving, description: 'Każda broda coś mówi. Zadbaj, żeby mówiła dobrze.' },
+    { id: 'strzyzenie-mycie', label: 'Strzyżenie + mycie', price: 65, duration: 45, Icon: WashEngraving, description: 'Ze świeżą głową przez życie idzie się lżej.' },
+    { id: 'wasy', label: 'Pielęgnacja wąsów', price: 30, duration: 20, Icon: MustacheEngraving, description: 'Wąsy to poważna sprawa. Serio.' },
   ]
 }

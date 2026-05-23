@@ -27,13 +27,21 @@ export default function App() {
       </a>
       <Header />
       <Hero />
-      <div className="rule-ornament px-8">✦</div>
+      <div style={{ borderTop: '2px solid var(--ink)', borderBottom: '2px solid var(--ink)', margin: '0' }}>
+        <p className="section-band">✦ Cennik Zabiegów i Usługi ✦</p>
+      </div>
       <ServicesSection />
-      <div className="rule-ornament px-8">✦</div>
+      <div style={{ borderTop: '2px solid var(--ink)', borderBottom: '2px solid var(--ink)', margin: '0' }}>
+        <p className="section-band">✦ O Zakładzie i Mistrzyni ✦</p>
+      </div>
       <AboutSection />
-      <div className="rule-ornament px-8">✦</div>
+      <div style={{ borderTop: '2px solid var(--ink)', borderBottom: '2px solid var(--ink)', margin: '0' }}>
+        <p className="section-band">✦ Rezerwacja Wizyty ✦</p>
+      </div>
       <BookingSection />
-      <div className="rule-ornament px-8">✦</div>
+      <div style={{ borderTop: '2px solid var(--ink)', borderBottom: '2px solid var(--ink)', margin: '0' }}>
+        <p className="section-band">✦ Jak Nas Znaleźć ✦</p>
+      </div>
       <MapSection />
       <Footer />
     </div>

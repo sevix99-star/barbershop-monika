@@ -27,10 +27,10 @@ export default function ServicesSection() {
 
         {/* Services grid */}
         <div className="grid-services">
-          {services.map(({ id, label, price, duration, Icon, description }) => (
+          {services.map(({ id, label, price, duration, Icon, description }, idx) => (
             <article
               key={id}
-              className="ad-box-frame ad-box-interactive"
+              className={`ad-box-frame ad-box-interactive ${idx % 2 === 0 ? 'clipping-tilt-l' : 'clipping-tilt-r'}`}
               aria-label={`${label}, ${price} złotych, ${duration} minut`}
             >
               <div style={{ textAlign: 'center' }}>

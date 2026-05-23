@@ -15,6 +15,14 @@ export default function Hero() {
       style={{ background: 'var(--paper)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+        {/* Newspaper front-page masthead */}
+        <div className="newspaper-masthead">
+          <p className="newspaper-masthead-title">Kurier Barbierski</p>
+          <p className="newspaper-masthead-meta">
+            Tychów Nowy · Rok MMXXIII · Jedyny Zakład w Okolicy · Cena: Twój Wygląd
+          </p>
+        </div>
+
         <div className="grid-hero-new">
 
           {/* Left column — title, script, CTA */}
