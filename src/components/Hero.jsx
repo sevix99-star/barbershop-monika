@@ -1,10 +1,15 @@
+import { useFadeIn } from '../hooks/useFadeIn.js'
+
 /** Full-width newspaper front page hero */
 export default function Hero() {
+  const fadeRef = useFadeIn()
+
   return (
     <section
+      ref={fadeRef}
       id="main-content"
       aria-labelledby="hero-heading"
-      className="section-padding"
+      className="section-padding fade-in-section"
       style={{ background: 'var(--paper)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>

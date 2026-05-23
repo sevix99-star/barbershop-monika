@@ -1,12 +1,16 @@
 import MapSVG from './MapSVG.jsx'
+import { useFadeIn } from '../hooks/useFadeIn.js'
 
 /** Contact + map section */
 export default function MapSection() {
+  const fadeRef = useFadeIn()
+
   return (
     <section
+      ref={fadeRef}
       id="kontakt"
       aria-labelledby="contact-heading"
-      className="section-padding"
+      className="section-padding fade-in-section"
       style={{ background: 'var(--paper)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>

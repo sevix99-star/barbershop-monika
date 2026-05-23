@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { format } from 'date-fns'
+import Toast from '../Toast.jsx'
 
 const PL_PHONE = /^(\+48)?[\s-]?[0-9]{3}[\s-]?[0-9]{3}[\s-]?[0-9]{3}$/
 
@@ -11,6 +12,7 @@ export default function BookingForm({ service, date, time, onSubmit, onBack }) {
   const [errors, setErrors] = useState({})
   const [submitted, setSubmitted] = useState(false)
   const [booking, setBooking] = useState(null)
+  const [showToast, setShowToast] = useState(false)
 
   const validate = () => {
     const e = {}
@@ -37,6 +39,7 @@ export default function BookingForm({ service, date, time, onSubmit, onBack }) {
     })
     setBooking(entry)
     setSubmitted(true)
+    setShowToast(true)
   }
 
   const downloadIcs = () => {
@@ -68,7 +71,14 @@ export default function BookingForm({ service, date, time, onSubmit, onBack }) {
 
   if (submitted && booking) {
     return (
-      <div style={{ maxWidth: '500px', margin: '0 auto' }} role="status" aria-live="polite">
+      <>
+        {showToast && (
+          <Toast
+            message="✦ Rezerwacja została zapisana ✦"
+            onClose={() => setShowToast(false)}
+          />
+        )}
+        <div style={{ maxWidth: '500px', margin: '0 auto' }} role="status" aria-live="polite">
         {/* Confirmation card */}
         <div style={{
           border: '3px solid var(--ink)',
@@ -140,6 +150,7 @@ export default function BookingForm({ service, date, time, onSubmit, onBack }) {
           </div>
         </div>
       </div>
+      </>
     )
   }
 

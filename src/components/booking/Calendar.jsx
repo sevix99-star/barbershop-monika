@@ -2,7 +2,7 @@ import { useState } from 'react'
 import {
   format, startOfMonth, endOfMonth, eachDayOfInterval,
   startOfWeek, endOfWeek, isSameDay, isSameMonth,
-  isPast, isToday, addMonths, subMonths, getDay,
+  isPast, isToday, addMonths, subMonths, getDay, isSameWeek,
 } from 'date-fns'
 import { pl } from 'date-fns/locale'
 
@@ -117,6 +117,7 @@ export default function Calendar({ selected, onSelect, isDateFullyBooked }) {
           const fullyBooked = isFullyBooked(day)
           const isSelected = selected && isSameDay(day, selected)
           const today = isToday(day)
+          const inCurrentWeek = isSameWeek(day, new Date(), { weekStartsOn: 1 })
 
           let bg = 'transparent'
           let color = 'var(--ink)'
@@ -129,6 +130,7 @@ export default function Calendar({ selected, onSelect, isDateFullyBooked }) {
           else if (fullyBooked) { color = 'var(--red)' }
           else if (isSelected) { bg = 'var(--ink)'; color = 'var(--paper)'; border = '1px solid var(--ink)' }
           else if (today) { border = '2px solid var(--gold)' }
+          else if (inCurrentWeek) { bg = 'var(--paper-dk)' }
 
           const btnClass = [
             'cal-day-btn',

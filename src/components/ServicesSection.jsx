@@ -1,14 +1,17 @@
 import { SERVICES } from './Engravings.jsx'
+import { useFadeIn } from '../hooks/useFadeIn.js'
 
 /** Newspaper-style services grid with ad boxes */
 export default function ServicesSection() {
   const services = SERVICES()
+  const fadeRef = useFadeIn()
 
   return (
     <section
+      ref={fadeRef}
       id="usługi"
       aria-labelledby="services-heading"
-      className="section-padding"
+      className="section-padding fade-in-section"
       style={{ background: 'var(--paper)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>

@@ -1,10 +1,15 @@
+import { useFadeIn } from '../hooks/useFadeIn.js'
+
 /** About section in newspaper editorial style */
 export default function AboutSection() {
+  const fadeRef = useFadeIn()
+
   return (
     <section
+      ref={fadeRef}
       id="o-nas"
       aria-labelledby="about-heading"
-      className="section-padding"
+      className="section-padding fade-in-section"
       style={{ background: 'var(--paper-dk)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>

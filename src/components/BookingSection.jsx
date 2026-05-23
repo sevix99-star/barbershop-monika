@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { format } from 'date-fns'
 import { useBookings } from '../hooks/useBookings.js'
+import { useFadeIn } from '../hooks/useFadeIn.js'
 import ServiceSelector from './booking/ServiceSelector.jsx'
 import Calendar from './booking/Calendar.jsx'
 import TimeSlots from './booking/TimeSlots.jsx'
@@ -68,6 +69,7 @@ function ProgressDots({ step }) {
 }
 
 export default function BookingSection() {
+  const fadeRef = useFadeIn()
   const [step, setStep] = useState(0)
   const [selectedService, setSelectedService] = useState(null)
   const [selectedDate, setSelectedDate] = useState(null)
@@ -84,9 +86,10 @@ export default function BookingSection() {
 
   return (
     <section
+      ref={fadeRef}
       id="rezerwacja"
       aria-labelledby="booking-heading"
-      className="section-padding"
+      className="section-padding fade-in-section"
       style={{ background: 'var(--paper-lt)', borderBottom: '2px solid var(--ink)' }}
     >
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
